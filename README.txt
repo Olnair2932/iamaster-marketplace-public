@@ -17,15 +17,15 @@ Este repo e so o site. Escuta Firestore e Realtime do projeto iamaster-1d82a, co
 - SHA-1 cadastrado no Firebase Console
 
 3) Download publico (APK) - AgenteCraft-Android
-- Release atual: v1.5 - app-debug.apk
-- Link: https://github.com/Olnair2932/AgenteCraft-Android/releases/download/v1.5/app-debug.apk
+- Release atual: v1.6 - app-debug.apk
+- Link: https://github.com/Olnair2932/AgenteCraft-Android/releases/download/v1.6/app-debug.apk
 - Para atualizar: criar release vX.Y no AgenteCraft-Android, depois atualizar APK_URL em index.html
 
-Fluxo: App -> Login Google -> Criar agente -> Publicar -> Sincronizar Firestore -> Site mostra agente -> Botao Conversar -> Baixar APK v1.5
+Fluxo: App -> Login Google -> Criar agente -> Publicar -> Sincronizar Firestore -> Site mostra agente -> Botao Conversar -> Baixar APK v1.6
 
 Correcoes:
 - v1.4 - Sync por PATCH em agentes_craft/{agent.id} + token Firebase Auth, sem duplicar, sem filtro isPreset
-- v1.5 - Ao tocar em Conversar, abre a ultima conversa do agente em vez de criar nova toda vez. Conversa nao some ao fechar o app.
+- v1.6 - Ao tocar em Conversar, abre a ultima conversa do agente em vez de criar nova toda vez. Conversa nao some ao fechar o app.
 - Firestore limpo: 8 agentes (1,2,3,4,5,6,7,10), sem ID aleatorio, sem duplicado
 - AMeta AI: Manual vivo da Meta AI dentro do AgenteCraft - tira duvidas sobre Meta AI e Llama, ensina integrar via Llama API ou Groq, da codigo Kotlin pronto, compara Llama vs Gemini e separa o que e oficial do que e terceiro. So usa informacoes publicas.
 
